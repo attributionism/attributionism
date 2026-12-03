@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/header.svg" width="100%" alt="Kira" />
+<img src="header.svg" width="100%" alt="Kira" />
 
 <br />
 
@@ -14,13 +14,13 @@
 
 <br />
 
-<img src="assets/s-whoami.svg" width="100%" alt="01 // whoami" />
+<img src="s-whoami.svg" width="100%" alt="01 // whoami" />
 
-<img src="assets/whoami.svg" width="100%" alt="kira@arch fastfetch" />
+<img src="whoami.svg" width="100%" alt="kira@arch fastfetch" />
 
 <br />
 
-<img src="assets/s-stack.svg" width="100%" alt="02 // stack" />
+<img src="s-stack.svg" width="100%" alt="02 // stack" />
 
 <div align="center">
 
@@ -36,7 +36,7 @@
 
 <br />
 
-<img src="assets/s-activity.svg" width="100%" alt="03 // activity" />
+<img src="s-activity.svg" width="100%" alt="03 // activity" />
 
 <div align="center">
 
@@ -47,4 +47,4 @@
 
 <br />
 
-<img src="assets/footer.svg" width="100%" alt="exit" />
+<img src="footer.svg" width="100%" alt="exit" />
